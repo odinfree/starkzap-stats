@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:39:45Z",
+  "updated": "2026-12-16T16:23:16Z",
   "total": 216,
   "funnel": {
     "repos_with_package_dependency": 0,
@@ -1857,7 +1857,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-15"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "coppolajulien/winky-duel",
@@ -1989,7 +1989,7 @@
       "url": "https://github.com/sudosubin/agents.nix",
       "description": "Nixpkgs overlay for AI agent skills from skills.sh and skillsdirectory.com",
       "summary": "Nixpkgs overlay for AI agent skills from skills.sh and skillsdirectory.com",
-      "stars": 24,
+      "stars": 25,
       "created_at": "2026-02-04",
       "first_seen_at": "2026-05-15",
       "last_seen_at": "2026-12-16",
@@ -2034,7 +2034,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-15"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "ayush-ranjan-official/Covenant-CAD",
@@ -2214,7 +2214,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-15"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "hoddukzoa12/BTCLP",
@@ -2531,7 +2531,7 @@
       "url": "https://github.com/rust-lang/crates.io-index",
       "description": "Registry index for crates.io",
       "summary": "Registry index for crates.io",
-      "stars": 766,
+      "stars": 767,
       "created_at": "2014-11-04",
       "first_seen_at": "2026-05-23",
       "last_seen_at": "2026-12-16",
@@ -2559,7 +2559,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-15"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "Validator-POSTHUMAN/AI-skills-for-networks",
@@ -3436,7 +3436,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-15"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "rolldavid/privacy-benchmark",
@@ -3728,7 +3728,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-15"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "debojyoti10CC/debojyoti10CC",
@@ -3746,7 +3746,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-15"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "VkxProtocol/VKX-Wallet",
@@ -3817,7 +3817,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-14"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "Koushik1244/focus-app",
@@ -3953,7 +3953,7 @@
       ],
       "is_fork": false,
       "archived": false,
-      "pushed_at": "2026-12-14"
+      "pushed_at": "2026-12-16"
     },
     {
       "full_name": "dhanushonchain/TrustMeet",
